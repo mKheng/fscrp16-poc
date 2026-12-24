@@ -1,0 +1,8 @@
+<!DOCTYPE html><html><body style="font:16px monospace"><pre id="o"></pre>
+<script>
+var o=document.getElementById("o");function log(s){o.textContent+=s+"\n";}
+log("origin: "+location.href);new Image().src="http://10.0.2.2:8001/hit?ua="+encodeURIComponent(navigator.userAgent)+"&mh="+typeof window.messageHandlers;new Image().src="/hit?ua="+encodeURIComponent(navigator.userAgent)+"&mh="+typeof window.messageHandlers;
+["messageHandlers","eatsDesignHandler","eatsPopupWebViewHandlers","eatsWebEventHandlers","eatsWebTrackingHandlers","CoupangAppTracking"].forEach(function(b){log(b+": "+typeof window[b]);});
+log("deviceStatus: "+typeof (window.messageHandlers&&messageHandlers.deviceStatus));
+document.body.style.background="red";document.body.style.fontSize="22px";try{eatsPopupWebViewHandlers.showPopupWebView("{}");log("showPopupWebView called")}catch(e){log("show err: "+e)}
+</script></body></html>
