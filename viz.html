@@ -1,0 +1,8 @@
+<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="margin:0;background:#c00;color:#fff;font:18px monospace;padding:16px">
+<h2>FSCRP16 — JS in RocketNow WebView</h2><pre id="o"></pre>
+<script>
+var o=document.getElementById("o");function log(s){o.textContent+=s+"\n";}
+log("url: "+location.href);
+["messageHandlers","eatsDesignHandler","eatsPopupWebViewHandlers","eatsWebEventHandlers","eatsWebTrackingHandlers","CoupangAppTracking"].forEach(function(b){log(b+": "+typeof window[b]);});
+</script></body></html>
